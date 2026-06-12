@@ -1,0 +1,6 @@
+{
+  "name": "VOID Studio",
+  "description": "An interactive, high-performance digital art portfolio with immersive particle simulations, gravity custom responsive fields, and vertical-parallel smooth scroll layers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
